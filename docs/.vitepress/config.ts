@@ -45,14 +45,24 @@ export default defineConfig({
     },
     editLink: {
       pattern: `${repository}/edit/main/docs/:path`,
-      text: 'Editar esta página en GitHub',
+      text: 'Editar en GitHub',
     },
-    lastUpdatedText: 'Última actualización',
+    lastUpdated: {
+      text: 'Última actualización',
+      formatOptions: {
+        dateStyle: 'long',
+        timeStyle: 'short',
+        hourCycle: 'h23',
+        forceLocale: true,
+      },
+    },
     docFooter: {
       prev: 'Página anterior',
       next: 'Página siguiente',
     },
     darkModeSwitchLabel: 'Tema',
+    lightModeSwitchTitle: 'Cambiar a tema claro',
+    darkModeSwitchTitle: 'Cambiar a tema oscuro',
     sidebarMenuLabel: 'Menú',
     returnToTopLabel: 'Volver al inicio',
     search: {
