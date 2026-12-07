@@ -3,10 +3,6 @@
 La intención de esta guía es contar con un "machete" de comandos de la consola
 de Linux que suelen ser útiles a lo largo de la cursada y en las entregas.
 
-Para familiarizarse con el uso de los más básicos de una forma más interactiva,
-los invitamos a jugar a [Mario Bash](https://faq.utnso.com.ar/mariobash)
-:joystick:
-
 ## Comandos Básicos
 
 ### Ver la documentación oficial
