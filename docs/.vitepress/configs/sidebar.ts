@@ -85,10 +85,6 @@ export const sidebar: DefaultTheme.Sidebar = [
     collapsed: false,
     items: [
       {
-        text: 'Mario Bash',
-        link: 'https://faq.utnso.com.ar/mariobash'
-      },
-      {
         text: 'Guía de uso de Bash',
         link: '/guias/consola/bash'
       },
